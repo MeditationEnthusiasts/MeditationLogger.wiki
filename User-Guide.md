@@ -6,6 +6,6 @@ Below are pages that describe how to use the meditation logger.
   * [[Viewing the Log Book|guide_viewbook]]
   * [[Managing Logbook|guide_managebook]]
   * [[Importing to or Exporting from the logbook|guide_import_export]]
-  * [[Command Line Interface|guide_cli]]
+  * [[Command Line Interface|Command Line Interface Guide]]
   * [[HTTP Server|guide_server]]
   * [[Other Features|guide_other]]
