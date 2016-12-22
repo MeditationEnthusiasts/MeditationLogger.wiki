@@ -52,7 +52,7 @@ Not only is this software free, but anyone can view the source code [[Here|https
 
 ## Contributing ##
 
-**Developers**: Check out our [[issue tracker|https://github.com/MeditationEnthusiasts/MeditationLogger/issues]] and grab something to tackle.  Then submit a pull request on our [[GitHub|https://github.com/MeditationEnthusiasts/MeditationLogger/pulls]].  Read the C# style guide [[here|csharp_style_guide]].
+**Developers**: Check out our [[issue tracker|https://github.com/MeditationEnthusiasts/MeditationLogger/issues]] and grab something to tackle.  Then submit a pull request on our [[GitHub|https://github.com/MeditationEnthusiasts/MeditationLogger/pulls]].  Read the C# style guide [[here|https://gist.github.com/xforever1313/8161f6988f2341caa8a82bdcc8de964f]].
 
 **Testers**: Download the latest software and follow your platform's [[test plan|test_plan]] to try to find bugs.
 
